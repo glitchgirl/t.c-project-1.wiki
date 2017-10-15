@@ -34,3 +34,10 @@ go to position x,x in pos, then x in alpha then compare these to position x,x in
 ***
 Problems:
 <b>NO UGLY ERRORS<b/>
+***
+
+            string[] states = {"0","1","2","3","4","5"};
+            string[] alpha = { "1", "2" };
+            string[,] transfunc = new string[7,3] { { "0", "1", "3" }, { "0", "2", "4" }, { "1", "2", "3" }, { "2", "1", "5" }, { "3", "1", "2" }, { "4", "2", "1" }, { "5", "1", "4" } };
+            string[] start = {"0"};
+            string[] final = {"1"};
